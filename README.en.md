@@ -7,6 +7,7 @@ I build practical tools trying to weave AI into real workflows — from a 27k+ A
 **Featured**
 
 - **[prompt-gallery](https://github.com/lukaizj/prompt-gallery)** ![Stars](https://img.shields.io/github/stars/lukaizj/prompt-gallery?style=flat-square&color=c9a96e&labelColor=181614) — 27,035 curated AI images & copy-ready prompts across 14 categories / 100 subcategories, with a fast **[Live Gallery ↗](https://lukaizj.github.io/prompt-gallery/)**
+- **[video-prompt-hub](https://github.com/lukaizj/video-prompt-hub)** ![Stars](https://img.shields.io/github/stars/lukaizj/video-prompt-hub?style=flat-square&color=d2b483&labelColor=111110) — 6,279 AI video prompts & visual frames (Seedance 2.5 / Veo 3.1 / Sora 2 / Kling / 377 Muse Studio), with a **[Live Video Gallery ↗](https://lukaizj.github.io/video-prompt-hub/)**
 - **[gzh-article-pipeline](https://github.com/lukaizj/gzh-article-pipeline)** ![Stars](https://img.shields.io/github/stars/lukaizj/gzh-article-pipeline?style=flat-square&color=c9a96e&labelColor=181614) — End-to-end WeChat Official Account pipeline from topic gating and covers to QA and draft publishing
 
 **Also building**
