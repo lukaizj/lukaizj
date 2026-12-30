@@ -7,6 +7,7 @@
 **主要项目**
 
 - **[prompt-gallery](https://github.com/lukaizj/prompt-gallery)** ![Stars](https://img.shields.io/github/stars/lukaizj/prompt-gallery?style=flat-square&color=c9a96e&labelColor=181614) — 27,035 条 AI 图像与可复制提示词合集（14 大类 / 100 小类，持续更新），配即开即用的 **[在线画廊 ↗](https://lukaizj.github.io/prompt-gallery/)**
+- **[video-prompt-hub](https://github.com/lukaizj/video-prompt-hub)** ![Stars](https://img.shields.io/github/stars/lukaizj/video-prompt-hub?style=flat-square&color=d2b483&labelColor=111110) — 6,279 条带真实画面的 AI 视频提示词暗房画廊（Seedance 2.5 / Veo 3.1 / Sora 2 / Kling / 377 条 Muse 专区），支持 **[在线体验 ↗](https://lukaizj.github.io/video-prompt-hub/)**
 - **[gzh-article-pipeline](https://github.com/lukaizj/gzh-article-pipeline)** ![Stars](https://img.shields.io/github/stars/lukaizj/gzh-article-pipeline?style=flat-square&color=c9a96e&labelColor=181614) — 微信公众号从选题、封面、质检到推送草稿箱的自动流水线
 
 **也在折腾**
