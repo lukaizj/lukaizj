@@ -1,38 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="LUKAI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="LUKAI">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#23211D" stroke-width="1"/>
+    <pattern id="g-dark-zh" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E1C18" stroke-width="0.9"/>
     </pattern>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <radialGradient id="glow-dark-zh" cx="82%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#C9A96E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line-dark-zh" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#C9A96E"/>
       <stop offset="100%" stop-color="#C9A96E" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#121110" stop-opacity="0.1"/>
-      <stop offset="55%" stop-color="#121110" stop-opacity="0.8"/>
-      <stop offset="100%" stop-color="#121110" stop-opacity="0.1"/>
+    <linearGradient id="vig-dark-zh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F0E0D" stop-opacity="0.05"/>
+      <stop offset="48%" stop-color="#0F0E0D" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0F0E0D" stop-opacity="0.0"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="189" rx="12" fill="#121110" stroke="#2A2620" stroke-width="1"/>
-  <rect x="1" y="1" width="878" height="188" rx="12" fill="url(#grid)" opacity="0.7"/>
-  <rect x="1" y="1" width="878" height="188" rx="12" fill="url(#fade)"/>
 
-  <!-- Top meta line -->
-  <text x="48" y="42" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="2.2" fill="#8C857A">奇点造物所 · AI WORKFLOWS · 3D · TOOLS</text>
-  <text x="832" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#706A61">GITHUB.COM/LUKAIZJ</text>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="14" fill="#0F0E0D" stroke="#2A2620" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#g-dark-zh)" opacity="0.8"/>
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#vig-dark-zh)"/>
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#glow-dark-zh)"/>
 
-  <!-- Minimal geometric reticle -->
-  <g transform="translate(756, 108)" fill="none" stroke="#C9A96E">
-    <circle r="48" stroke-width="0.9" opacity="0.24"/>
-    <circle r="32" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.48"/>
-    <circle r="14" stroke-width="1" opacity="0.72"/>
-    <line x1="-60" y1="0" x2="60" y2="0" stroke-width="0.8" opacity="0.22"/>
-    <line x1="0" y1="-60" x2="0" y2="60" stroke-width="0.8" opacity="0.22"/>
-    <polygon points="0,-5 5,0 0,5 -5,0" fill="#C9A96E" stroke="none" opacity="0.95"/>
+  <!-- Subtle corner registration marks -->
+  <g stroke="#C9A96E" stroke-width="1.2" opacity="0.55" fill="none">
+    <path d="M 18 32 L 18 18 L 32 18"/>
+    <path d="M 868 18 L 882 18 L 882 32"/>
+    <path d="M 18 188 L 18 202 L 32 202"/>
+    <path d="M 868 202 L 882 202 L 882 188"/>
   </g>
 
-  <!-- Main wordmark -->
-  <text x="46" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="600" letter-spacing="10" fill="#F4F1EA">LUKAI</text>
-  <rect x="48" y="129" width="160" height="1.6" fill="url(#accent)"/>
-  <text x="48" y="156" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1.4" fill="#9E978B">试图用 AI 做点什么。</text>
+  <!-- Studio badge pill -->
+  <rect x="48" y="34" width="118" height="24" rx="12" fill="#1B1915" stroke="#302A20" stroke-width="1"/>
+  <circle cx="62" cy="46" r="2.8" fill="#C9A96E"/>
+  <text x="72" y="50" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="500" letter-spacing="1.4" fill="#F5F2EB">奇点造物所</text>
+
+  <text x="180" y="50" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.5" letter-spacing="2" fill="#6E685E">AI WORKFLOWS · 3D · TOOLS</text>
+  <text x="850" y="50" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="10" letter-spacing="1.6" fill="#6E685E">GITHUB.COM/LUKAIZJ</text>
+
+  <!-- Right architectural orbital emblem -->
+  <g transform="translate(742, 118)" fill="none" stroke="#C9A96E">
+    <circle r="70" stroke-width="0.7" opacity="0.2"/>
+    <circle r="52" stroke-width="0.9" stroke-dasharray="2 6" opacity="0.42"/>
+    <circle r="34" stroke-width="0.9" opacity="0.32"/>
+    <circle r="15" stroke-width="1.1" opacity="0.72"/>
+    <ellipse rx="66" ry="22" stroke-width="0.8" transform="rotate(-22)" opacity="0.38"/>
+    <ellipse rx="66" ry="22" stroke-width="0.8" transform="rotate(28)" opacity="0.22"/>
+    <line x1="-84" y1="0" x2="84" y2="0" stroke-width="0.7" opacity="0.22"/>
+    <line x1="0" y1="-84" x2="0" y2="84" stroke-width="0.7" opacity="0.22"/>
+    <polygon points="0,-5.5 5.5,0 0,5.5 -5.5,0" fill="#C9A96E" stroke="none"/>
+  </g>
+
+  <!-- Wordmark & tagline -->
+  <text x="46" y="132" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="600" letter-spacing="11" fill="#F5F2EB">LUKAI</text>
+  <rect x="48" y="148" width="210" height="1.5" fill="url(#line-dark-zh)"/>
+  <text x="48" y="178" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1.2" fill="#A39C90">试图用 AI 做点什么。</text>
 </svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="900" height="48" role="img" aria-label="Tech stack and studio">
+  <rect x="0.75" y="0.75" width="898.5" height="46.5" rx="10" fill="#0F0E0D" stroke="#2A2620" stroke-width="1"/>
+  <circle cx="24" cy="24" r="2.8" fill="#C9A96E"/>
+  <text x="38" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.5" letter-spacing="1.6" fill="#6E685E">PYTHON  ·  TYPESCRIPT  ·  NEXT.JS  ·  THREE.JS  ·  BLENDER</text>
+  <text x="876" y="28" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" letter-spacing="1.2" fill="#A39C90">公众号 · <tspan fill="#F5F2EB" font-weight="600">奇点造物所</tspan></text>
+</svg>
