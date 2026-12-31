@@ -12,8 +12,6 @@
 
 <br />
 
-### Featured
-
 <table>
   <tr>
     <td width="33.3%" valign="top">
@@ -33,37 +31,6 @@
       <img src="https://img.shields.io/github/stars/lukaizj/video-prompt-hub?style=flat-square&label=%E2%98%85&color=c9a96e&labelColor=181614" alt="stars" /><br /><br />
       <sub>6,279 AI video prompts with real previews (Seedance / Veo / Sora / Kling / Muse).</sub><br /><br />
       <sub><a href="https://lukaizj.github.io/video-prompt-hub/">Live Demo ↗</a></sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-### Experiments
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lukaizj/SmartBid-Pro"><b>SmartBid-Pro</b></a> · <sub>Desktop tender drafting, deduplication &amp; compliance</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lukaizj/car-mod-saas"><b>car-mod-saas</b></a> · <sub>3D car customizer with Next.js, Three.js &amp; Blender</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lukaizj/ai-blender-web-showcase"><b>ai-blender-web-showcase</b></a> · <sub>Blender MCP + Three.js interactive 3D showcase skill</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lukaizj/bigdata-sre-platform"><b>bigdata-sre-platform</b></a> · <sub>AI-assisted big data SRE troubleshooting</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lukaizj/hongshu-caicai"><b>hongshu-caicai</b></a> · <sub>Local Xiaohongshu collection workbench</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/lukaizj/mbti"><b>mbti</b></a> · <sub>16 MBTI work personalities for coding agents</sub>
     </td>
   </tr>
 </table>
