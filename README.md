@@ -8,10 +8,6 @@
 
 <p align="center">
   <sub><b>简体中文</b> · <a href="./README.en.md">English</a></sub>
-  <br /><br />
-  <img src="https://img.shields.io/github/stars/lukaizj?affiliations=OWNER&style=flat-square&label=STARS&color=c9a96e&labelColor=181614" alt="Stars" />
-  <img src="https://img.shields.io/github/followers/lukaizj?style=flat-square&label=FOLLOWERS&color=c9a96e&labelColor=181614" alt="Followers" />
-  <img src="https://img.shields.io/badge/公众号-奇点造物所-c9a96e?style=flat-square&labelColor=181614" alt="奇点造物所" />
 </p>
 
 <br />
