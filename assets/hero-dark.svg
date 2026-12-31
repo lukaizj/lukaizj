@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="LUKAI">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#23211D" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C9A96E"/>
+      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#121110" stop-opacity="0.1"/>
+      <stop offset="55%" stop-color="#121110" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#121110" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="189" rx="12" fill="#121110" stroke="#2A2620" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="188" rx="12" fill="url(#grid)" opacity="0.7"/>
+  <rect x="1" y="1" width="878" height="188" rx="12" fill="url(#fade)"/>
+
+  <!-- Top meta line -->
+  <text x="48" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.2" fill="#8C857A">AI WORKFLOWS · 3D · TOOLS</text>
+  <text x="832" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6" fill="#706A61">GITHUB.COM/LUKAIZJ</text>
+
+  <!-- Minimal geometric reticle -->
+  <g transform="translate(756, 108)" fill="none" stroke="#C9A96E">
+    <circle r="48" stroke-width="0.9" opacity="0.24"/>
+    <circle r="32" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.48"/>
+    <circle r="14" stroke-width="1" opacity="0.72"/>
+    <line x1="-60" y1="0" x2="60" y2="0" stroke-width="0.8" opacity="0.22"/>
+    <line x1="0" y1="-60" x2="0" y2="60" stroke-width="0.8" opacity="0.22"/>
+    <polygon points="0,-5 5,0 0,5 -5,0" fill="#C9A96E" stroke="none" opacity="0.95"/>
+  </g>
+
+  <!-- Main wordmark -->
+  <text x="46" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="600" letter-spacing="10" fill="#F4F1EA">LUKAI</text>
+  <rect x="48" y="129" width="160" height="1.6" fill="url(#accent)"/>
+  <text x="48" y="156" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1.4" fill="#9E978B">试图用 AI 做点什么。</text>
+</svg>
